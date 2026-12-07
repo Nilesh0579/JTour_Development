@@ -7,4 +7,5 @@ urlpatterns=[
     path('signup/', views.signup, name='signup'),
     path('login/', views.user_login, name='user_login'),
     path('logout/', views.logout, name='logout'),
+    path('destination/<int:destination_id>/', views.destination_detail, name='destination_detail'),
 ]

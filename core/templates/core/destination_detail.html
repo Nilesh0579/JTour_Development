@@ -1,0 +1,29 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ destination.name }} | JTour</title>
+</head>
+<body>
+
+    <h1>{{ destination.name }}</h1>
+
+    <img src="{{ destination.image.url }}"
+         alt="{{ destination.name }}"
+         width="400">
+
+    <h3>Location: {{ destination.location }}</h3>
+
+    <p>{{ destination.description }}</p>
+
+    <h3>Category: {{ destination.category }}</h3>
+
+    <h3>Entry Fee: ₹{{ destination.entry_fee }}</h3>
+
+    <a href="{% url 'home' %}">Back to Explore</a>
+
+</body>
+</html>

@@ -20,7 +20,7 @@ class Destination(models.Model):
         ('Temple', 'Temple'),
         ('Hill Station', 'Hill Station'),
         ('Historical', 'Historical'),
-        ('Other', 'Other'),
+        ('Dams', 'Dams'),
     ]
 
     name = models.CharField(max_length=150)

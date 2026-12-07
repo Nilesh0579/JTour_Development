@@ -111,26 +111,22 @@
             <button class="ExpB" id="Dam">Dams </button>
             <button class="ExpB" id="Temple">Temples </button>
             <div id="destination">
-                <div class="dest">
-                    <img src="{% static 'images/Maithon0.webp' %}" class="destimg">
-                    <h4 id="Maithon">Maithon Dam, Dhanbad</h4>
-                    <h5>From 2499/-</h5>
+                {% for destination in destinations %}
+                <a href="{% url 'destination_detail' destination.id %}"
+                    style="text-decoration: none; color: inherit;">
+                <div class="dest" data-category="{{ destination.category }}">
+                    <img src="{{ destination.image.url }}" class="destimg">
+
+                    <h4>{{ destination.name }}</h4>
+
+                    <p>{{ destination.location }}</p>
+
+                    <h5>Entry Fee: ₹{{ destination.entry_fee }}</h5>
                 </div>
-                <div class="dest">
-                    <img src="{% static 'images/chandil_dam.jpg' %}" class="destimg">
-                    <h4>Chandil Dam, Chandil</h4>
-                    <h5>From 2499/-</h5>
-                </div>
-                <div class="dest">
-                    <img src="{% static 'images/deghar2.webp' %}" class="destimg">
-                    <h4 id="Baidyanath">Baidyanath Dham, Deoghar</h4>
-                    <h5>From 3499/-</h5>
-                </div>
-                <div class="dest">
-                    <img src="{% static 'images/rajappa1.webp' %}" class="destimg">
-                    <h4>Chhinnamasta Temple, Rajrappa</h4>
-                    <h5>From 2999/-</h5>
-                </div>
+                </a>
+                {% empty %}
+                    <p>No destinations available.</p>
+                {% endfor %}
             </div>
         </section>
         <section class="Contact" id="Contact">

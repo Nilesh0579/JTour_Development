@@ -7,7 +7,7 @@ let viewAll=()=>{
                     <h5>From 1999/-</h5>
                 </div>
                 <div class="dest">
-                    <img src="images/Dassam_fall.avif" class="destimg">
+                    <img src= "images/Dassam_fall.avif"  class="destimg">
                     <h4>Dassam Falls, Ranchi</h4>
                     <h5>From 1999/-</h5>
                 </div>
@@ -60,7 +60,7 @@ let view_Waterfalls=()=>{
                     <h5>From 1999/-</h5>
                 </div>
                 <div class="dest">
-                    <img src="images/Dassam_fall.avif" class="destimg">
+                    <img src="images/Dassam_fall.avif"   class="destimg">
                     <h4>Dassam Falls, Ranchi</h4>
                     <h5>From 1999/-</h5>
                 </div>
@@ -79,7 +79,7 @@ let view_Wildlife=()=>{
     <div id="destination-list">
         <div class="dest">
             <img src="images/betla-national-park.jpg" class="destimg">
-            <h4id="Betla">Betla National Park, Latehar</h4>
+            <h4 id="Betla">Betla National Park, Latehar</h4>
             <h5>From 2699/-</h5>
         </div>
         <div class="dest">
