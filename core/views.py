@@ -1,9 +1,10 @@
 from django.shortcuts import render
-from .models import ContactMessage, Destination
+from .models import ContactMessage, Destination, Booking
 from django.http import HttpResponse
 from django.contrib.auth.models import User
 from django.contrib.auth import authenticate, login as auth_login, logout as auth_logout
 from django.shortcuts import redirect
+from datetime import date
 
 # Create your views here.
 
@@ -22,11 +23,64 @@ def home(request):
 
 def destination_detail(request, destination_id):
     destination = Destination.objects.get(id=destination_id)
-
     return render(
         request,
         'core/destination_detail.html',
         {'destination': destination}
+    )
+# create the booking view
+
+def create_booking(request, destination_id):
+
+    if request.method == 'POST':
+        if not request.user.is_authenticated:
+            return HttpResponse("Please log in before booking.")
+
+        booking_date = request.POST.get('booking_date')
+        if not booking_date:
+            return HttpResponse("Booking date is required.")
+        if booking_date <str(date.today()):
+            return HttpResponse("Booking date cannot be in the past.")
+        visitors = request.POST.get('visitors')
+        if not visitors:
+            return HttpResponse("Number of visitors is required.")
+        if visitors.isdigit() and int(visitors) <=0:
+            return HttpResponse("Number of visitors must be greater than 0.")
+        destination = Destination.objects.filter(id=destination_id).first()
+        if destination is None:
+            return HttpResponse("Selected destination not found.")
+
+        booking = Booking.objects.create(
+            user=request.user,
+            destination=destination,
+            booking_date=booking_date,
+            visitors=visitors
+        )
+
+    return HttpResponse(f"""
+    <h2>Booking Confirmed!</h2>
+    <p>Booking Reference: JT-{booking.id}</p>
+    <p>Destination: {booking.destination.name}</p>
+    <p>Booking Date: {booking.booking_date}</p>
+    <p>Visitors: {booking.visitors}</p>
+    <p>Status: {booking.status}</p>
+    """
+    )
+    return HttpResponse("Invalid request.")
+
+# Create My Bookings view
+
+def my_bookings(request):
+
+    if not request.user.is_authenticated:
+        return HttpResponse("Please log in to view your bookings.")
+
+    bookings = Booking.objects.filter(user=request.user)
+
+    return render(
+        request,
+        'core/my_bookings.html',
+        {'bookings': bookings}
     )
 
 # Create the contact view

@@ -1,6 +1,6 @@
 
 from django.db import models
-
+from django.contrib.auth.models import User
 
 class ContactMessage(models.Model):
     name = models.CharField(max_length=100)
@@ -12,14 +12,11 @@ class ContactMessage(models.Model):
     def __str__(self):
         return f"{self.name} - {self.subject}"
 
-
 class Destination(models.Model):
     CATEGORY_CHOICES = [
         ('Waterfall', 'Waterfall'),
         ('Wildlife', 'Wildlife'),
         ('Temple', 'Temple'),
-        ('Hill Station', 'Hill Station'),
-        ('Historical', 'Historical'),
         ('Dams', 'Dams'),
     ]
 
@@ -36,3 +33,25 @@ class Destination(models.Model):
 
     def __str__(self):
         return self.name
+
+class Booking(models.Model):
+
+    STATUS_CHOICES = [
+        ('Pending', 'Pending'),
+        ('Confirmed', 'Confirmed'),
+        ('Cancelled', 'Cancelled'),
+    ]
+
+    user = models.ForeignKey(User, on_delete=models.CASCADE)
+    destination = models.ForeignKey(Destination, on_delete=models.CASCADE)
+    booking_date = models.DateField()
+    visitors = models.PositiveIntegerField()
+    status = models.CharField(
+        max_length=20,
+        choices=STATUS_CHOICES,
+        default='Pending'
+    )
+    created_at = models.DateTimeField(auto_now_add=True)
+
+    def __str__(self):
+        return f"{self.user.username} - {self.destination.name}"

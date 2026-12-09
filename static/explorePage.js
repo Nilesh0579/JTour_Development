@@ -26,7 +26,7 @@ document.querySelector("#Wild").addEventListener("click", () => {
 });
 
 document.querySelector("#Dam").addEventListener("click", () => {
-    filterDestinations("Dam");
+    filterDestinations("Dams");
 });
 
 document.querySelector("#Temple").addEventListener("click", () => {

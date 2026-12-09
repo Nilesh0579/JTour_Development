@@ -20,10 +20,10 @@
             <a href="#Explore" class="menu">Explore</a>
             <a href="#Contact" class="menu">Contact</a>
             {% if user.is_authenticated %}
+                <a href="{% url 'my_bookings' %}">My Bookings</a>
                 <button id="logout" class="menu" onclick="window.location.href='/logout'">Logout</button>
             {% else %}
                 <button id="login" class="menu">Login</button>
-
             {% endif %}
             </div>
         </nav>
