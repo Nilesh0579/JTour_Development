@@ -1,0 +1,49 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block title %} JTour - About {% endblock %}
+
+{% block content %}
+        <section class="About" id="About">
+            <div class="adiv0">
+                <div class="adiv1">
+                    <h1>About Us</h1>
+                    <div class="hrid">
+                        <hr>
+                        <i class="fa-solid fa-plane"></i>
+                    </div>
+                    <p>Welcome to <span> JTour </span>, Your travel guide to explore the beauty of Jharkhand.</p><br>
+                    <p>Our goal is to help people discover the best tourist place across the state. From beautyfulll waterfall and green forests to hills, temples, and wildlife, Jharkhand has many amazing places to visite.</p><br>
+                    <p>JTour provides simple and usefull information to make your trip easier and more enjoyable. whether you are planing a family trip, a holiday with friends, or a solo adventure, we are here to help you.</p><br>
+                    <p>Start your journy with JTour and explore the nature beauty and rich culture of Jharkhand.</p>
+                </div>
+                <div class="adiv2">
+                    <img src="{% static 'images/Hundru falls.jpg' %}" width="400px" height="300px" >
+                </div>
+            </div>
+            <div id="adivh2"><h2>Why Travel With Us ? </h2></div>
+            <div class="adiv0_1">
+                <div class="adiv00">
+                    <i class="fa-solid fa-tags"></i>
+                    <h3>Best Pirces</h3>
+                    <p>We offer the best prices and amazing deals for your journey.</p>
+                </div>
+                <div class="adiv00">
+                    <i class="fa-regular fa-handshake"></i>
+                    <h3>Trusted Service</h3>
+                    <p>Our team is avaliable 24/7 to assist you anytime.</p>
+                </div>
+                <div class="adiv00">
+                    <i class="fa-solid fa-hotel"></i>
+                    <h3>Handpicked Hotels</h3>
+                    <p>We partner with top-rated hotels for your comfortable stay.</p>
+                </div>
+                <div class="adiv00">
+                    <i class="fa-solid fa-photo-film"></i>
+                    <h3>Memorable Experiences</h3>
+                    <p>We help you create memories that last lifetime.</p>
+                </div>
+            </div>
+        </section>
+ 
+{% endblock %}

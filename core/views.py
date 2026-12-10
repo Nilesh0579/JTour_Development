@@ -5,19 +5,34 @@ from django.contrib.auth.models import User
 from django.contrib.auth import authenticate, login as auth_login, logout as auth_logout
 from django.shortcuts import redirect
 from datetime import date
+from django.contrib.auth.decorators import login_required
 
 # Create your views here.
 
 # Create the home view
 
 def home(request):
+    return render(request,'core/home.html',)
+
+# Create the about view
+
+def about(request):
+    return render(request,'core/about.html')
+
+# Create the Destination view
+def explore(request):
+    query = request.GET.get('q', '')
     destinations = Destination.objects.all()
 
-    return render(
-        request,
-        'core/index.html',
-        {'destinations': destinations}
-    )
+    if query:
+        destinations = destinations.filter(name__icontains=query) | destinations.filter(location__icontains=query)
+    return render(request,'core/explore.html',{'destinations': destinations})
+
+# Create the contact page view
+# Create the Contact page view
+
+def contact_page(request):
+    return render(request, 'core/contact.html')
 
 #Create the destination detail view
 
@@ -28,13 +43,12 @@ def destination_detail(request, destination_id):
         'core/destination_detail.html',
         {'destination': destination}
     )
-# create the booking view
 
+# create the booking view
+@login_required
 def create_booking(request, destination_id):
 
     if request.method == 'POST':
-        if not request.user.is_authenticated:
-            return HttpResponse("Please log in before booking.")
 
         booking_date = request.POST.get('booking_date')
         if not booking_date:
@@ -69,11 +83,8 @@ def create_booking(request, destination_id):
     return HttpResponse("Invalid request.")
 
 # Create My Bookings view
-
+@login_required
 def my_bookings(request):
-
-    if not request.user.is_authenticated:
-        return HttpResponse("Please log in to view your bookings.")
 
     bookings = Booking.objects.filter(user=request.user)
 
@@ -81,6 +92,29 @@ def my_bookings(request):
         request,
         'core/my_bookings.html',
         {'bookings': bookings}
+    )
+
+# Create Dashboard view
+@login_required
+def dashboard(request):
+
+    bookings = Booking.objects.filter(user=request.user)
+
+    total_bookings = bookings.count()
+    pending_bookings = bookings.filter(status='Pending').count()
+    confirmed_bookings = bookings.filter(status='Confirmed').count()
+    cancelled_bookings = bookings.filter(status='Cancelled').count()
+
+    return render(
+        request,
+        'core/dashboard.html',
+        {
+            'bookings': bookings,
+            'total_bookings': total_bookings,
+            'pending_bookings': pending_bookings,
+            'confirmed_bookings': confirmed_bookings,
+            'cancelled_bookings': cancelled_bookings
+        }
     )
 
 # Create the contact view
@@ -91,6 +125,10 @@ def contact(request):
         email =request.POST.get('email')
         subject =request.POST.get('subject')
         message =request.POST.get('message')
+
+        if not name or not email or not subject or not message:
+            return HttpResponse("All fields are required.")
+        
         ContactMessage.objects.create(name=name, email=email, subject=subject, message=message)
         return HttpResponse("Thank you for contacting us. We will get back to you soon.")
     return HttpResponse("Invalid request method. Please use POST to submit the contact form.")
@@ -140,7 +178,7 @@ def user_login(request):
         else:
             return HttpResponse("Invalid email or password.")
 
-    return HttpResponse("Invalid request.")
+    return redirect('/')
 
 # Create the logout view
 

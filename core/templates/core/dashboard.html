@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dashboard | JTour</title>
+</head>
+<body>
+
+    <h1>Welcome, {{ user.username }}!</h1>
+
+    <h2>Account Information</h2>
+    <p>Username: {{ user.username }}</p>
+    <p>Email: {{ user.email }}</p>
+
+    <h2>Booking Summary : </h2>
+    <p>Total Bookings: {{ total_bookings }}</p>
+    <p>Pending Bookings: {{ pending_bookings }}</p>
+    <p>Confirmed Bookings: {{ confirmed_bookings }}</p>
+    <p>Cancelled Bookings: {{ cancelled_bookings }}</p>
+    <br>
+    <a href="{% url 'my_bookings' %}">View My Bookings</a>
+    <a href="{% url 'home' %}">Back to Home</a>
+</body>
+</html>

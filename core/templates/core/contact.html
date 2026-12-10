@@ -1,0 +1,38 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block title %} JTour - Contact {% endblock %}
+
+{% block content %}
+    <section class="Contact" id="Contact">
+            <div id="Cdiv">
+                <h1>Get In Touch</h1>
+                <div class="hrid">
+                    <hr>
+                    <i class="fa-solid fa-plane"></i>
+                </div>
+                <p>Have questions or need assistance?<br> We are here to help!!</p><br>
+                <h4><i class="fa-solid fa-envelope"></i>Email : info@jtour.com</h4>
+                <h4><i class="fa-solid fa-phone"></i>Phone : +123456789</h4>
+                <h4><i class="fa-solid fa-location-dot"></i>Address : Dimna, Jamshedpur, Jharkhand-831012</h4>
+                <h4>Follow Us <br>
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-linkedin"></i></h4>
+            </div>
+            <form id="Cform" method="post" action="{% url 'contact' %}">
+                {% csrf_token %}
+                <label>Your Name</label>
+                <input type="text" name="name" required placeholder="Enter your name" class="Cinput">
+                <label>Email Address</label>
+                <input type="email" name="email" required placeholder="Enter your email" class="Cinput">
+                <label>Subject</label>
+                <input type="text" name="subject" required placeholder="Enter subject" class="Cinput">
+                <label>Message</label>
+                <textarea name="message" required placeholder="write your message...."></textarea>
+                <button type="submit" class="hb1">Submit</button>
+            </form>
+        </section>
+
+{% endblock %}

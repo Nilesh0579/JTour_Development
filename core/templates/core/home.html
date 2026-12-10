@@ -1,0 +1,42 @@
+    {% extends 'core/base.html' %}
+    {% load static %}
+
+    {% block title %}JTour - Home {% endblock %}
+
+    {% block content %}
+
+    <section class="Home" id="Home">
+        <div id="hodiv0"><br><br>
+            <h1>Explore The <br> Beauty Of <span style="color: green;">Jharkhand</span></h1><br>
+            <h3>Discover breathtaking waterfalls, lush forest, <br> ancient temples, scenic valleys, and unforgetable adventure <br> - all in one place</h3><br><br>
+            <a class="hb1" href="{% url 'explore' %}">Explore Now</a>
+            <a class="hb2" href="{% url 'about' %}">Learn More</a>
+        </div>
+        <div id="hodiv0_1">
+            <h2>Popular Destination</h2>
+        </div>
+        <div id="hodiv1">
+            <div class="dest">
+                <img src="{% static 'images/Dassam_fall.avif' %}" width="300px" height="200px">
+                <h4>Dassam Fall, Ranchi</h4>
+                <h5>from 1999/-</h5><button>View more</button>
+            </div>
+            <div class="dest">
+                <img src="{% static 'images/parasnath-hills.jpg' %}" width="300px" height="200px">
+                <h4>Parasnath Hill, Giridih</h4>
+                <h5>from 2499/-</h5>
+            </div>
+            <div class="dest">
+                <img src="{% static 'images/deghar1.jpg' %}" width="300px" height="200px">
+                <h4>Baidyanath Dham, Deoghar</h4>
+                <h5>from 2999/-</h5>
+            </div>
+            <div class="dest">
+                <img src="{% static 'images/chandil_dam.jpg' %}" width="300px" height="200px">
+                <h4>Chindil Dam, Seraikela Kharsawan</h4>
+                <h5>from 1999/-</h5>
+            </div>
+        </div>
+    </section>
+
+{% endblock %}

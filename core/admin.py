@@ -2,7 +2,12 @@
 from django.contrib import admin
 from .models import ContactMessage, Destination, Booking
 
-admin.site.register(ContactMessage)
+@admin.register(ContactMessage)
+class ContactMessageAdmin(admin.ModelAdmin):
+    list_display = ('name', 'email', 'subject', 'created_at')
+    search_fields = ('name', 'email', 'subject')
+    list_filter = ('created_at',)
+
 @admin.register(Booking)
 class BookingAdmin(admin.ModelAdmin):
     list_display = (
