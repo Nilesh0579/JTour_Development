@@ -4,39 +4,62 @@
 {% block title %} JTour - Explore {% endblock %}
 
 {% block content %}
-    <section class="Explore" id="Explore">
-            <h1>Explore Destinations </h1>
-            <form method="GET" action="{% url 'explore' %}">
-                <input type="text" name="q" placeholder="Search destinations by name or location..." value="{{ query }}">
-                <button type="submit">Search</button>
-            </form>
-            <button class="ExpB" id="all">All </button>
-            <button class="ExpB" id="Waterfall">Waterfalls </button>
-            <button class="ExpB" id="Wild">Wildelifes </button>
-            <button class="ExpB" id="Dam">Dams </button>
-            <button class="ExpB" id="Temple">Temples </button>
-            <div id="destination">
-                {% for destination in destinations %}
-                <a href="{% url 'destination_detail' destination.id %}"
-                    style="text-decoration: none; color: inherit;">
-                <div class="dest" data-category="{{ destination.category }}">
+
+<section class="Explore" id="Explore">
+    <h1>Explore Destinations</h1>
+
+    <!-- Search Form -->
+    <form method="GET" action="{% url 'explore' %}">
+        <input type="text" name="q" placeholder="Search destinations by name or location..." value="{{ query }}">
+        <button type="submit" class="hb1">Search</button>
+    </form>
+
+    <!-- Sorting -->
+    <div class="sort-container">
+        <label for="sortDestinations">Sort By:</label>
+
+        <select id="sortDestinations">
+            <option value="default">Default</option>
+            <option value="name_asc">Name (A-Z)</option>
+            <option value="name_desc">Name (Z-A)</option>
+            <option value="fee_asc">Entry Fee (Low to High)</option>
+            <option value="fee_desc">Entry Fee (High to Low)</option>
+        </select>
+    </div>
+
+    <!-- Category Filters -->
+    <button class="ExpB" id="all">All</button>
+    <button class="ExpB" id="Waterfall">Waterfalls</button>
+    <button class="ExpB" id="Wild">Wildlife</button>
+    <button class="ExpB" id="Dam">Dams</button>
+    <button class="ExpB" id="Temple">Temples</button>
+
+    <!-- Destination Cards -->
+    <div id="destination">
+        {% for destination in destinations %}
+            <a href="{% url 'destination_detail' destination.id %}"
+               style="text-decoration: none; color: inherit;">
+
+                <div class="dest"
+                     data-category="{{ destination.category }}"
+                     data-name="{{ destination.name }}"
+                     data-fee="{{ destination.entry_fee }}">
+
                     <img src="{{ destination.image.url }}" class="destimg">
-
                     <h4>{{ destination.name }}</h4>
-
                     <p>{{ destination.location }}</p>
-
                     <h5>Entry Fee: ₹{{ destination.entry_fee }}</h5>
                 </div>
-                </a>
-                {% empty %}
-                {% if query %}
+            </a>
+
+        {% empty %}
+            {% if query %}
                 <p>No destinations found for "{{ query }}".</p>
-                {% else %}
+            {% else %}
                 <p>No destinations available.</p>
-                {% endif %}
-            </div>
-        </section>
-    
-{% endfor %}
+            {% endif %}
+        {% endfor %}
+    </div>
+</section>
+
 {% endblock %}

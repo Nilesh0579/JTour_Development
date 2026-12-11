@@ -1,10 +1,10 @@
 #loginB{
     background-image: url(images/background.jpeg);
     background-size: cover;
-    margin-bottom: -150px;
+    margin-bottom: 2px;
 }
 #l_div{
-    margin-top: 200px;
+    margin-top: 250px;
 }
 #login h1{
     font-size: 90px;
@@ -44,4 +44,50 @@
     display: block;
     text-align: center;
     margin-top:40px;
+}
+@media (max-width: 768px) {
+
+    #loginB {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 15px;
+    }
+
+    #l_div {
+        width: 100%;
+        max-width: 450px;
+        margin-top: 20px;
+    }
+
+    #l_div h1 {
+        font-size: clamp(35px, 8vw, 50px);
+    }
+
+    #l_div h3 {
+        font-size: 18px;
+    }
+
+    .form {
+        width: 100%;
+        max-width: 450px;
+        height: auto;
+        margin: 20px 0;
+        padding: 22px;
+        box-sizing: border-box;
+    }
+
+    .form .Cinput {
+        width: 100%;
+    }
+
+    .form button {
+        width: 100%;
+        height: auto;
+        min-height: 48px;
+        margin-top: 25px;
+    }
+
+    .l_p {
+        margin-top: 25px;
+    }
 }

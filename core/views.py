@@ -6,6 +6,7 @@ from django.contrib.auth import authenticate, login as auth_login, logout as aut
 from django.shortcuts import redirect
 from datetime import date
 from django.contrib.auth.decorators import login_required
+from django.views.decorators.http import require_POST
 
 # Create your views here.
 
@@ -26,7 +27,7 @@ def explore(request):
 
     if query:
         destinations = destinations.filter(name__icontains=query) | destinations.filter(location__icontains=query)
-    return render(request,'core/explore.html',{'destinations': destinations})
+    return render(request,'core/explore.html',{'destinations': destinations, 'query':query})
 
 # Create the contact page view
 # Create the Contact page view
@@ -44,43 +45,49 @@ def destination_detail(request, destination_id):
         {'destination': destination}
     )
 
-# create the booking view
+# Create the booking view
 @login_required
 def create_booking(request, destination_id):
 
-    if request.method == 'POST':
+    if request.method != 'POST':
+        return HttpResponse("Invalid request.")
 
-        booking_date = request.POST.get('booking_date')
-        if not booking_date:
-            return HttpResponse("Booking date is required.")
-        if booking_date <str(date.today()):
-            return HttpResponse("Booking date cannot be in the past.")
-        visitors = request.POST.get('visitors')
-        if not visitors:
-            return HttpResponse("Number of visitors is required.")
-        if visitors.isdigit() and int(visitors) <=0:
-            return HttpResponse("Number of visitors must be greater than 0.")
-        destination = Destination.objects.filter(id=destination_id).first()
-        if destination is None:
-            return HttpResponse("Selected destination not found.")
+    booking_date = request.POST.get('booking_date')
 
-        booking = Booking.objects.create(
-            user=request.user,
-            destination=destination,
-            booking_date=booking_date,
-            visitors=visitors
-        )
+    if not booking_date:
+        return HttpResponse("Booking date is required.")
+
+    if booking_date < str(date.today()):
+        return HttpResponse("Booking date cannot be in the past.")
+
+    visitors = request.POST.get('visitors')
+
+    if not visitors:
+        return HttpResponse("Number of visitors is required.")
+
+    if not visitors.isdigit() or int(visitors) <= 0:
+        return HttpResponse("Number of visitors must be a positive number.")
+
+    destination = Destination.objects.filter(id=destination_id).first()
+
+    if destination is None:
+        return HttpResponse("Selected destination not found.")
+
+    booking = Booking.objects.create(
+        user=request.user,
+        destination=destination,
+        booking_date=booking_date,
+        visitors=int(visitors)
+    )
 
     return HttpResponse(f"""
-    <h2>Booking Confirmed!</h2>
-    <p>Booking Reference: JT-{booking.id}</p>
-    <p>Destination: {booking.destination.name}</p>
-    <p>Booking Date: {booking.booking_date}</p>
-    <p>Visitors: {booking.visitors}</p>
-    <p>Status: {booking.status}</p>
-    """
-    )
-    return HttpResponse("Invalid request.")
+        <h2>Booking Confirmed!</h2>
+        <p>Booking Reference: JT-{booking.id}</p>
+        <p>Destination: {booking.destination.name}</p>
+        <p>Booking Date: {booking.booking_date}</p>
+        <p>Visitors: {booking.visitors}</p>
+        <p>Status: {booking.status}</p>
+    """)
 
 # Create My Bookings view
 @login_required
@@ -137,10 +144,13 @@ def contact(request):
 
 def signup(request):
     if request.method == 'POST':
-        name = request.POST.get('name')
-        email = request.POST.get('email')
+        name = request.POST.get('name','').strip()
+        email = request.POST.get('email','').strip()
         password = request.POST.get('password')
         confirm_password = request.POST.get('confirm_password')
+
+        if not name or not email or not password or not confirm_password:
+            return HttpResponse("All field are required.")
 
         if password != confirm_password:
             return HttpResponse("Passwords do not match.")
@@ -181,7 +191,7 @@ def user_login(request):
     return redirect('/')
 
 # Create the logout view
-
+@require_POST
 def logout(request):
     auth_logout(request)
     return redirect('/')

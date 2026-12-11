@@ -9,7 +9,7 @@
     <h1>My Bookings</h1>
     {% for booking in bookings %}
     <div>
-            <h3>{{ booking.destination.name }}</h3>\
+            <h3>{{ booking.destination.name }}</h3>
             <p>Booking Reference: JT-{{ booking.id }}</p>
             <p>Booking Date: {{booking.booking_date}}</p>
             <p>Number of Visitors: {{booking.visitors}}</p>
