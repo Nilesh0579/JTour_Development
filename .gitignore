@@ -16,3 +16,6 @@ db.sqlite3-journal
 .idea/
 .DS_Store
 Thumbs.db
+
+# Environment and secret files
+*.log
