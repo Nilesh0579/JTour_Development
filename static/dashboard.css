@@ -1,0 +1,68 @@
+body h1{
+    text-align: center;
+    color:blue;
+    font-size: 50px;
+    font-weight: bolder;
+    margin: 0;
+}
+body h2{
+    margin: 0;
+    color: black;
+    font-size: 40px;
+    font-weight: bold;
+}
+body p{
+    font-size: 25px;
+}
+hr{
+    border: 2px solid black;
+}
+body a{
+    background: rgb(182, 246, 130);
+    color: red;
+    padding: 10px;
+    border: 2px solid green;
+    text-decoration: none;
+    border: 20px;
+}
+body h2,p,a{
+    margin-left: 50px;
+}
+
+/* Responsive Design */
+
+/* For Tablets */
+@media screen and (max-width: 768px) {
+    body h1 {
+        font-size: 40px;
+    }
+
+    body h2 {
+        font-size: 32px;
+    }
+
+    body p {
+        font-size: 20px;
+    }
+}
+
+/* For Mobile Phones */
+@media screen and (max-width: 480px) {
+    body h1 {
+        font-size: 30px;
+    }
+    body h2 {
+        font-size: 25px;
+    }
+    body p {
+        font-size: 16px;
+    }
+    body a {
+        display: inline-block;
+        padding: 8px;
+        font-size: 14px;
+    }
+    body h2,p,a{
+        margin-left: 15px;
+    }
+}

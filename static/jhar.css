@@ -288,8 +288,6 @@ nav img{
 }
 /* footer part....................................... */
 footer{
-    /* position: relative;
-    top: 0; */
     padding-bottom: 20px;
     display:flex;
     flex-wrap: wrap;
@@ -310,6 +308,37 @@ footer{
 .fdiv p{
     line-height: 1.7rem;
 }
+
+.footer-bottom {
+    margin-top: 20px;
+    width: 100%;
+    background-color: #050542;
+    color: white;
+    padding: 10px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+}
+
+.footer-bottom p {
+    margin: 0;
+}
+
+.developer-name {
+    color: #00ff66;
+    font-weight: bold;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+}
+
 /* Mobile Responsive */
 @media (max-width: 480px) {
     .Explore form {

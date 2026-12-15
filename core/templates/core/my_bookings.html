@@ -1,15 +1,18 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'dashboard.css' %}">
     <title>Document</title>
 </head>
 <body>
     <h1>My Bookings</h1>
+    <hr>
     {% for booking in bookings %}
     <div>
-            <h3>{{ booking.destination.name }}</h3>
+            <h2>{{ booking.destination.name }}</h2>
             <p>Booking Reference: JT-{{ booking.id }}</p>
             <p>Booking Date: {{booking.booking_date}}</p>
             <p>Number of Visitors: {{booking.visitors}}</p>

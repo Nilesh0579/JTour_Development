@@ -1,15 +1,17 @@
 
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'dashboard.css' %}">
     <title>My Dashboard | JTour</title>
 </head>
 <body>
 
     <h1>Welcome, {{ user.username }}!</h1>
-
+    <hr>
     <h2>Account Information</h2>
     <p>Username: {{ user.username }}</p>
     <p>Email: {{ user.email }}</p>
