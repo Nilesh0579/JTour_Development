@@ -13,13 +13,12 @@ let login_Fun=()=>{
             <input type="email" name="email" required placeholder="Enter your email" class="Cinput">
             <label for="password">Password</label>
             <input type="password" name="password" required placeholder="Enter Your Password" class="Cinput">
-            <span id="l_span">Forgot Password?</span>
+            <span id="l_span" onclick="forgot_Password()" >Forgot Password?</span>
             <input type="checkbox">Remember Me <br>
             <button type="submit">Login</button>
             <p class="l_p">Don't have an Account? <span onclick="create_New()">Sign Up</span></p>
         </form>
     </section>`;
-
 // Login Form Submission Event Listener
 
     document.querySelector("#loginForm").addEventListener("submit", async (e) => {
@@ -56,6 +55,12 @@ let login_Fun=()=>{
 }
 let butt=document.querySelector("#login");
 butt.addEventListener("click", login_Fun);
+
+// Forgot Password Function
+let forgot_Password = () => {
+    window.location.href = "/password-reset/";
+};
+
 
 //Create New Account Button Content.....................................after click
 
