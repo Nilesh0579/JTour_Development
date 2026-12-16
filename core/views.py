@@ -1,3 +1,4 @@
+import random
 from django.shortcuts import render, redirect
 from .models import ContactMessage, Destination, Booking
 from django.http import HttpResponse
@@ -12,7 +13,10 @@ from django.views.decorators.http import require_POST
 # Create the home view
 
 def home(request):
-    return render(request,'core/home.html',)
+    destinations = list(Destination.objects.all())
+    random_destinations = random.sample(destinations, min(len(destinations), 3))
+
+    return render(request, 'core/home.html', {'destinations': random_destinations})
 
 # Create the about view
 

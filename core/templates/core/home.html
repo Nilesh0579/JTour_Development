@@ -16,27 +16,15 @@
             <h2>Popular Destination</h2>
         </div>
         <div id="hodiv1">
+        {% for destination in destinations %}
             <div class="dest">
-                <img src="{% static 'images/Dassam_fall.avif' %}" class="destimg">
-                <h4>Dassam Fall, Ranchi</h4>
-                <h5>from 1999/-</h5>
+                <img src="{{ destination.image.url }}" class="destimg">
+                <h4>{{ destination.name }}</h4>
+                <h5>From {{ destination.entry_fee }}/-</h5>
             </div>
-            <div class="dest">
-                <img src="{% static 'images/parasnath-hills.jpg' %}" class="destimg">
-                <h4>Parasnath Hill, Giridih</h4>
-                <h5>from 2499/-</h5>
-            </div>
-            <div class="dest">
-                <img src="{% static 'images/deghar1.jpg' %}" class="destimg">
-                <h4>Baidyanath Dham, Deoghar</h4>
-                <h5>from 2999/-</h5>
-            </div>
-            <div class="dest">
-                <img src="{% static 'images/chandil_dam.jpg' %}" class="destimg">
-                <h4>Chindil Dam, Seraikela Kharsawan</h4>
-                <h5>from 1999/-</h5>
-            </div>
-        </div>
+        {% empty %}
+        <p>No destinations available yet.</p>
+        {% endfor %}
+</div>
     </section>
-
 {% endblock %}
