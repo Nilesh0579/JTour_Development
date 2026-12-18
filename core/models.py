@@ -18,21 +18,30 @@ class Destination(models.Model):
         ('Wildlife', 'Wildlife'),
         ('Temple', 'Temple'),
         ('Dams', 'Dams'),
+        ('Hill Station', 'Hill Station')
     ]
 
     name = models.CharField(max_length=150)
     location = models.CharField(max_length=200)
     description = models.TextField()
     image = models.ImageField(upload_to='Destination/')
-    category = models.CharField(
-        max_length=50,
-        choices=CATEGORY_CHOICES
-    )
+    category = models.CharField(max_length=50,choices=CATEGORY_CHOICES)
     entry_fee = models.DecimalField(max_digits=8, decimal_places=2)
     created_at = models.DateTimeField(auto_now_add=True)
 
     def __str__(self):
         return self.name
+    
+class DestinationImage(models.Model):
+    destination = models.ForeignKey(
+        Destination,
+        on_delete=models.CASCADE,
+        related_name='gallery_images'
+    )
+    image = models.ImageField(upload_to='Destination/Gallery/')
+
+    def __str__(self):
+        return f"{self.destination.name} - Gallery Image"
 
 class Booking(models.Model):
 

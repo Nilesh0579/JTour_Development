@@ -1,6 +1,6 @@
 
 from django.contrib import admin
-from .models import ContactMessage, Destination, Booking
+from .models import ContactMessage, Destination, Booking, DestinationImage
 
 @admin.register(ContactMessage)
 class ContactMessageAdmin(admin.ModelAdmin):
@@ -20,12 +20,13 @@ class BookingAdmin(admin.ModelAdmin):
         'status',
         'created_at'
     )
-
     list_filter = ('status', 'booking_date')
     search_fields = ('user__username', 'destination__name')
     ordering = ('-created_at',)
     list_per_page = 10
-
+class DestinationImageInline(admin.TabularInline):
+    model = DestinationImage
+    extra = 3
 @admin.register(Destination)
 class DestinationAdmin(admin.ModelAdmin):
     list_display = ('name', 'location', 'category', 'entry_fee', 'created_at')
@@ -33,3 +34,4 @@ class DestinationAdmin(admin.ModelAdmin):
     search_fields = ('name', 'location')
     ordering = ('name',)
     list_per_page = 10
+    inlines =[DestinationImageInline]

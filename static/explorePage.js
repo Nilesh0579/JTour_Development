@@ -37,7 +37,8 @@ if (destinationContainer) {
         Waterfall: "Waterfall",
         Wild: "Wildlife",
         Dam: "Dams",
-        Temple: "Temple"
+        Temple: "Temple",
+        Hill_Station:"Hill Station",
     };
 
     Object.entries(categories).forEach(([buttonId, category]) => {

@@ -1,10 +1,10 @@
-
 {% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'destination_details.css' %}">
     <title>{{ destination.name }} | JTour</title>
 </head>
 <body>
@@ -14,17 +14,22 @@
     <img src="{{ destination.image.url }}"
          alt="{{ destination.name }}"
          width="400">
-
     <h3>Location: {{ destination.location }}</h3>
-
     <p>{{ destination.description }}</p>
-
     <h3>Category: {{ destination.category }}</h3>
-
     <h3>Entry Fee: ₹{{ destination.entry_fee }}</h3>
-
     <hr>
-
+    <h2>Photo Gallery</h2>
+    <div class="destination-gallery">
+        {% for gallery in destination.gallery_images.all %}
+            <div class="gallery-item">
+                <img src="{{ gallery.image.url }}" alt="{{ destination.name }}"width="250">
+            </div>
+        {% empty %}
+            <p>No additional images available.</p>
+        {% endfor %}
+    </div>
+    <hr>
 <h2>Book Your Visit</h2>
 <form id="bookingForm" method="POST" action="{% url 'create_booking' destination.id %}">
     {% csrf_token %}

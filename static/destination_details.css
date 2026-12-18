@@ -1,0 +1,56 @@
+body h1,h2{
+    text-align: center;
+    color: darkblue;
+    text-decoration: underline;
+}
+body form{
+    padding-left: 50px;
+}
+form input{
+    width: 300px;
+}
+body a ,button{
+    text-decoration: none;
+    background-color: rgb(139,252,147);
+    padding: 10px;
+    border: 1px solid yellowgreen;
+}
+a{
+    margin-left: 50px;
+}
+.destination-gallery {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+    padding: 15px 5px;
+    scroll-behavior: smooth;
+}
+
+.gallery-item {
+    flex: 0 0 250px;
+}
+
+.gallery-item img {
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+@media (max-width: 480px) {
+    body form{
+        padding: 0;
+    }
+    a{
+        margin-left: 0;
+    }
+}
+@media (max-width: 600px){
+    body form{
+        padding: 10px;
+    }
+    a{
+        margin-left: 10px;
+    }
+}
