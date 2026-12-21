@@ -1,0 +1,377 @@
+[
+{
+  "model": "core.destination",
+  "pk": 1,
+  "fields": {
+    "name": "Dassam Falls",
+    "location": "Ranchi, Jharkhand",
+    "description": "Important information\r\n- Location: Near Taimara village, Ranchi district, Jharkhand.\r\n- Distance: Approximately 40–45 km from Ranchi.\r\n- Height: Approximately 44 metres (144 feet).\r\n- River: Kanchi River, a tributary of the Subarnarekha River.\r\n- Other names: Dassam Ghagh and Dassam Garh.\r\n- Famous for: Scenic waterfall, rocky landscape, greenery and picnics.\r\n- Best visiting season: October to March; monsoon offers a more powerful waterfall but requires extra caution\r\n\r\nDassam Falls, also known as Dassam Ghagh, is one of the most beautiful natural attractions in Jharkhand. Located near Taimara village in the Ranchi district, this magnificent waterfall is formed by the Kanchi River, which cascades down from a height of approximately 44 metres (144 feet). Surrounded by rocky cliffs, dense green forests and breathtaking natural scenery, Dassam Falls offers a peaceful escape for visitors. The waterfall is a popular destination for nature lovers, photographers and families looking for a memorable picnic experience. Its powerful flow and scenic surroundings make it one of the must-visit waterfalls when exploring the natural beauty of Jharkhand.",
+    "image": "media/Destination/Dassam_fall_kfaigc",
+    "category": "Waterfall",
+    "entry_fee": "2000.00",
+    "created_at": "2026-12-07T05:48:03.894Z"
+  }
+},
+{
+  "model": "core.destination",
+  "pk": 2,
+  "fields": {
+    "name": "Dalma Wildlife Sanctuary",
+    "location": "Dalma Hills, near Jamshedpur, Jharkhand",
+    "description": "Important information\r\n- Location: Dalma Hills, near Jamshedpur, Jharkhand.\r\n- Districts: East Singhbhum and Saraikela-Kharsawan.\r\n- Established: 1976 (notified as a wildlife sanctuary).\r\n- Total area: Approximately 193 square kilometres.\r\n- Famous for: Indian elephants and rich biodiversity.\r\n- Wildlife: Elephants, barking deer, wild boar, sloth bears, porcupines and Indian giant squirrels.\r\n- Forest type: Dry peninsular Sal and mixed deciduous forests.\r\n- Nearby attractions: Dimna Lake, Dalma Hilltop and Chandil Dam.\r\n- Best visiting season: October to March.\r\n\r\nDalma Wildlife Sanctuary is one of the most popular natural attractions in Jharkhand, located near the industrial city of Jamshedpur. Established in 1976, the sanctuary covers approximately 193 square kilometres of beautiful forests and hills. It is especially famous for its significant population of Indian elephants and is also home to various wildlife species, including barking deer, wild boars, sloth bears, porcupines and several species of birds. Surrounded by dense Sal forests and scenic mountain landscapes, Dalma offers visitors an opportunity to experience nature, wildlife and adventure. Tourists can enjoy scenic drives, trekking, nature photography and breathtaking views from Dalma Hilltop. The sanctuary is an ideal destination for wildlife enthusiasts, nature lovers and adventure seekers.",
+    "image": "media/Destination/dalma_byczu1",
+    "category": "Wildlife",
+    "entry_fee": "2500.00",
+    "created_at": "2026-12-07T05:49:51.715Z"
+  }
+},
+{
+  "model": "core.destination",
+  "pk": 3,
+  "fields": {
+    "name": "Hundru Fall",
+    "location": "Latehar, Jharkhand",
+    "description": "Important information\r\n- Location: Ranchi district, Jharkhand, India.\r\n- Distance: Approximately 45 km from Ranchi.\r\n- Height: Approximately 98 metres (320 feet).\r\n- River: Subarnarekha River.\r\n- Famous for: Scenic waterfall, trekking, photography and picnics.\r\n- Nearby attraction: Getalsud Dam.\r\n- Best visiting season: August to March, depending on rainfall and local conditions.\r\n\r\nHundru Falls is one of the most beautiful natural attractions in Jharkhand, located approximately 45 kilometres from Ranchi. Formed by the Subarnarekha River, this magnificent waterfall cascades down from a height of around 98 metres (320 feet), creating a breathtaking natural landscape. Surrounded by rocky cliffs, lush green forests and beautiful hills, Hundru Falls offers a peaceful escape for nature lovers and adventure enthusiasts. The waterfall is a popular destination for trekking, photography and picnics. During the monsoon season, it becomes especially spectacular as the river flows with greater force. With its stunning scenery and refreshing atmosphere, Hundru Falls is a must-visit destination for anyone exploring the natural beauty of Jharkhand.",
+    "image": "media/Destination/Hundru_Fall_kouxah",
+    "category": "Waterfall",
+    "entry_fee": "2500.00",
+    "created_at": "2026-12-07T05:50:58.090Z"
+  }
+},
+{
+  "model": "core.destination",
+  "pk": 4,
+  "fields": {
+    "name": "Chandil Dam",
+    "location": "Chandil, Seraikela-Kharsawan district, Jharkhand",
+    "description": "Important information\r\n- Location: Chandil, Seraikela-Kharsawan district, Jharkhand.\r\n- Distance: Approximately 35 km from Jamshedpur.\r\n- River: Subarnarekha (Swarnarekha) River.\r\n- Project: Part of the Subarnarekha Multipurpose Project.\r\n- Famous for: Boating, photography, sightseeing and picnics.\r\n- Nearby attractions: Dalma Hills, Patkum Museum and Jayda Temple.\r\n- Best visiting season: October to March.\r\n- Nearest railway station: Chandil Junction.\r\n\r\nChandil Dam is one of the most beautiful tourist destinations in Jharkhand, located in the Seraikela-Kharsawan district near Jamshedpur. Built across the Subarnarekha River as part of the Subarnarekha Multipurpose Project, the dam is surrounded by scenic hills, lush greenery and a vast reservoir. It is a popular destination for boating, photography, sightseeing and family picnics. Visitors can enjoy breathtaking views of the water and the nearby Dalma Hills while experiencing the peaceful atmosphere of nature. The nearby Patkum Museum also offers an opportunity to explore the historical and archaeological heritage of the region. With its natural beauty and recreational activities, Chandil Dam is an ideal getaway for nature lovers and travellers exploring Jharkhand.",
+    "image": "media/Destination/chandil_fgblph",
+    "category": "Dams",
+    "entry_fee": "2500.00",
+    "created_at": "2026-12-07T08:36:01.354Z"
+  }
+},
+{
+  "model": "core.destination",
+  "pk": 5,
+  "fields": {
+    "name": "Parasnath Hill",
+    "location": "Giridih district, Jharkhand, India",
+    "description": "Important information\r\n- Location: Giridih district, Jharkhand, India.\r\n- Height: Approximately 1,350 metres (4,429 feet).\r\n- Famous for: Natural beauty, mountain trekking and Jain pilgrimage.\r\n- Religious importance: It is one of the holiest pilgrimage sites for the Jain community.\r\n- Other name: Sammed Shikharji.\r\n- Tribal significance: The Santhal community reveres the hill as Marang Buru.\r\n- Special attraction: Beautiful green forests, mountain views and ancient shrines.\r\n\r\nParasnath Hill, also known as Sammed Shikharji, is one of the most beautiful and sacred destinations in Jharkhand. Located in the Giridih district, it is the highest mountain peak in the state, standing approximately 1,350 metres above sea level. Surrounded by lush green forests and breathtaking natural landscapes, the hill offers a peaceful atmosphere and stunning panoramic views. It is an important pilgrimage site for the Jain community, as it is believed that 20 of the 24 Jain Tirthankaras attained salvation here. The hill is also known as Marang Buru among the Santhal tribal community. With its spiritual significance, scenic beauty and trekking opportunities, Parasnath Hill is a remarkable destination for nature lovers, pilgrims and adventure enthusiasts.",
+    "image": "media/Destination/Parshnath_nlhdr9",
+    "category": "Hill Station",
+    "entry_fee": "3000.00",
+    "created_at": "2026-12-18T09:15:09.906Z"
+  }
+},
+{
+  "model": "core.destination",
+  "pk": 6,
+  "fields": {
+    "name": "Rajrappa Temple",
+    "location": "Rajrappa, Ramgarh district, Jharkhand",
+    "description": "Important information\r\n- Location: Rajrappa, Ramgarh district, Jharkhand.\r\n- Presiding deity: Goddess Maa Chhinnamastika.\r\n- Religious importance: A major Hindu pilgrimage destination and an important Shakti worship site.\r\n- Distance: Approximately 28 km from Ramgarh.\r\n- River confluence: Damodar and Bhairavi (Bhera) rivers.\r\n- Architecture: Known for its distinctive Tantric-influenced temple architecture.\r\n- Nearby attraction: Rajrappa Waterfall.\r\n\r\nRajrappa Temple, also known as Maa Chhinnamastika Temple, is one of the most famous religious destinations in Jharkhand. Located in the Ramgarh district, this sacred temple is dedicated to Goddess Chhinnamastika, one of the ten Mahavidyas. Situated at the beautiful confluence of the Damodar and Bhairavi rivers, the temple is known for its spiritual significance and unique architectural style. Devotees from Jharkhand, Bihar and West Bengal visit this holy place throughout the year to seek the blessings of Maa Chhinnamastika. Surrounded by natural beauty, rivers and the nearby Rajrappa Waterfall, it offers a memorable combination of spirituality, culture and nature.",
+    "image": "media/Destination/Rajrappa_rmkojy",
+    "category": "Temple",
+    "entry_fee": "2500.00",
+    "created_at": "2026-12-18T09:25:21.835Z"
+  }
+},
+{
+  "model": "core.destination",
+  "pk": 7,
+  "fields": {
+    "name": "Deoghar",
+    "location": "Deoghar district, Jharkhand, India",
+    "description": "Important information\r\n- Location: Deoghar district, Jharkhand, India.\r\n- Famous for: Baba Baidyanath Dham, one of the 12 Jyotirlingas of Lord Shiva.\r\n- Other names: Baba Dham and Baidyanath Dham.\r\n- Religious importance: An important Hindu pilgrimage destination.\r\n- Famous festival: Shravani Mela, celebrated during the Hindu month of Shravan.\r\n- Natural attractions: Trikut Pahar, Nandan Pahar and Tapovan.\r\n- Other attractions: Naulakha Temple and Satsang Ashram.\r\n\r\nDeoghar, also known as Baba Baidyanath Dham, is one of the most famous spiritual and tourist destinations in Jharkhand. Located in the Santhal Pargana region, the city is renowned for the sacred Baba Baidyanath Temple, one of the twelve Jyotirlingas dedicated to Lord Shiva. Every year, thousands of devotees visit Deoghar, especially during the famous Shravani Mela, to offer prayers and seek blessings. Apart from its religious importance, Deoghar is surrounded by beautiful natural landscapes and offers attractions such as Trikut Pahar, Nandan Pahar, Tapovan and Naulakha Temple. With its rich cultural heritage, peaceful atmosphere and scenic beauty, Deoghar is a wonderful destination for pilgrims, nature lovers and travellers.",
+    "image": "media/Destination/Deoghar_eqqk8f",
+    "category": "Temple",
+    "entry_fee": "5000.00",
+    "created_at": "2026-12-18T09:29:19.353Z"
+  }
+},
+{
+  "model": "core.destination",
+  "pk": 8,
+  "fields": {
+    "name": "Betla National Park",
+    "location": "Betla, Latehar district, Jharkhand, India",
+    "description": "Important information\r\n- Location: Betla, Latehar district, Jharkhand, India.\r\n- Established: Notified as a national park in 1986.\r\n- Area: Approximately 226.33 square kilometres.\r\n- Famous for: Wildlife, jungle safari and dense forests.\r\n- Wildlife: Bengal tigers, elephants, leopards, sloth bears, bison, deer and many bird species.\r\n- Forest type: Sal, bamboo and mixed deciduous forests.\r\n- Special attraction: Jeep safari and wildlife watching.\r\n- Nearby attractions: Palamau Fort, Netarhat and Koel View Point.\r\n- Best visiting season: November to March.\r\n\r\nBetla National Park is one of the most beautiful wildlife destinations in Jharkhand, located in the Latehar district. Spread across approximately 226 square kilometres, it is an important part of the Palamau Tiger Reserve and is known for its rich biodiversity and dense Sal and bamboo forests. The park is home to a variety of wildlife, including Bengal tigers, elephants, leopards, sloth bears, bison and several species of deer and birds. Visitors can explore the natural beauty of the forest through guided jeep safaris and wildlife observation. The park also offers beautiful landscapes, waterfalls and historical attractions such as the ancient Palamau Fort. With its diverse wildlife, peaceful surroundings and adventurous safari experiences, Betla National Park is a must-visit destination for nature lovers and wildlife enthusiasts.",
+    "image": "media/Destination/betal_l35s67",
+    "category": "Wildlife",
+    "entry_fee": "3000.00",
+    "created_at": "2026-12-18T09:47:43.793Z"
+  }
+},
+{
+  "model": "core.destination",
+  "pk": 9,
+  "fields": {
+    "name": "Jagannath Temple",
+    "location": "Jagannathpur, Dhurwa, Ranchi, Jharkhand",
+    "description": "Important information\r\n- Location: Jagannathpur, Dhurwa, Ranchi, Jharkhand.\r\n- Built in: 1691 AD.\r\n- Built by: Thakur Ani Nath Shahdeo, the king of Barkagarh.\r\n- Dedicated to: Lord Jagannath, Lord Balabhadra and Goddess Subhadra.\r\n- Architecture: Inspired by the famous Jagannath Temple of Puri, Odisha.\r\n- Height: Approximately 100 feet.\r\n- Famous festival: Annual Rath Yatra.\r\n- Special attraction: Hilltop location offering panoramic views of Ranchi city.\r\n- Distance: Approximately 11 km from Ranchi Railway Station\r\n\r\nJagannath Temple is one of the most famous religious and historical attractions in Jharkhand, located on a small hill in Jagannathpur, Dhurwa, Ranchi. Built in 1691 by Thakur Ani Nath Shahdeo, the temple is dedicated to Lord Jagannath, along with Lord Balabhadra and Goddess Subhadra. Its beautiful architecture is inspired by the famous Jagannath Temple of Puri, Odisha. The temple is especially popular for its grand annual Rath Yatra, which attracts thousands of devotees and visitors from different parts of the country. Situated on a hilltop, it also offers breathtaking panoramic views of Ranchi city. With its rich history, spiritual atmosphere and cultural significance, Jagannath Temple is a must-visit destination for anyone exploring Jharkhand.",
+    "image": "media/Destination/jagannath_ahhqdj",
+    "category": "Temple",
+    "entry_fee": "2500.00",
+    "created_at": "2026-12-18T09:52:58.865Z"
+  }
+},
+{
+  "model": "core.destination",
+  "pk": 10,
+  "fields": {
+    "name": "Maithon Dam",
+    "location": "Maithon, Dhanbad district, Jharkhand",
+    "description": "Important information\r\n- Location: Maithon, Dhanbad district, Jharkhand.\r\n- River: Barakar River.\r\n- Built by: Damodar Valley Corporation (DVC).\r\n- Completed: 1957.\r\n- Height: Approximately 56 metres.\r\n- Length: Approximately 4.4 km.\r\n- Famous for: Boating, sightseeing, photography and picnics.\r\n- Special attraction: South Asia's first underground hydropower station.\r\n- Nearby attractions: Maa Kalyaneshwari Temple, Deer Park and Sabuj Deep.\r\n- Best visiting season: October to February.\r\n\r\nMaithon Dam is one of the most beautiful tourist destinations in Jharkhand, located in the Dhanbad district near the Jharkhand-West Bengal border. Built across the Barakar River by the Damodar Valley Corporation (DVC), the dam was completed in 1957 and is an important part of the region's water and power management system. Surrounded by green hills and a vast reservoir, Maithon Dam is a popular destination for boating, photography, sightseeing and family picnics. It is also famous for housing South Asia's first underground hydropower station. Visitors can enjoy the peaceful atmosphere, beautiful sunset views and nearby attractions such as Maa Kalyaneshwari Temple and Deer Park. With its natural beauty and engineering significance, Maithon Dam is a wonderful destination for travellers exploring Jharkhand.",
+    "image": "media/Destination/mithon1_xpmwv5",
+    "category": "Dams",
+    "entry_fee": "3000.00",
+    "created_at": "2026-12-18T09:57:46.880Z"
+  }
+},
+{
+  "model": "core.destination",
+  "pk": 11,
+  "fields": {
+    "name": "Netarhat",
+    "location": "Netarhat, Latehar District, Jharkhand, India",
+    "description": "Important Information\r\n- Name: Netarhat\r\n- Location: Latehar, Jharkhand\r\n- Category: Hill Station\r\n- Entry Fee: No general entry fee\r\n- Main attraction: Sunrise and Sunset Points\r\n\r\nNetarhat, popularly known as the Queen of Chotanagpur, is a beautiful hill station located in the Latehar district of Jharkhand. Situated at an altitude of approximately 1,128 metres, it is famous for its pleasant climate, lush green forests, breathtaking valleys and spectacular sunrise and sunset views. Popular attractions include Magnolia Sunset Point, Sunrise Point, Koel View Point and the beautiful Ghaghri Waterfalls. Visitors can enjoy sightseeing, nature walks, photography and exploring the surrounding hills and forests. With its peaceful atmosphere and stunning natural landscapes, Netarhat is a perfect destination for nature lovers, families and adventure enthusiasts.",
+    "image": "media/Destination/neterhat_x586oa",
+    "category": "Hill Station",
+    "entry_fee": "3500.00",
+    "created_at": "2026-12-18T10:08:23.449Z"
+  }
+},
+{
+  "model": "core.destinationimage",
+  "pk": 1,
+  "fields": {
+    "destination": 8,
+    "image": "media/Destination/Gallery/betal1_bassnw"
+  }
+},
+{
+  "model": "core.destinationimage",
+  "pk": 2,
+  "fields": {
+    "destination": 8,
+    "image": "media/Destination/Gallery/betal2_lpag4w"
+  }
+},
+{
+  "model": "core.destinationimage",
+  "pk": 3,
+  "fields": {
+    "destination": 8,
+    "image": "media/Destination/Gallery/betal3_bys5ig"
+  }
+},
+{
+  "model": "core.destinationimage",
+  "pk": 4,
+  "fields": {
+    "destination": 4,
+    "image": "media/Destination/Gallery/chandil1_arrh5s"
+  }
+},
+{
+  "model": "core.destinationimage",
+  "pk": 5,
+  "fields": {
+    "destination": 4,
+    "image": "media/Destination/Gallery/chandil2_s89lpy"
+  }
+},
+{
+  "model": "core.destinationimage",
+  "pk": 6,
+  "fields": {
+    "destination": 4,
+    "image": "media/Destination/Gallery/chandil3_vkxczo"
+  }
+},
+{
+  "model": "core.destinationimage",
+  "pk": 7,
+  "fields": {
+    "destination": 2,
+    "image": "media/Destination/Gallery/dalma1_anwbxp"
+  }
+},
+{
+  "model": "core.destinationimage",
+  "pk": 8,
+  "fields": {
+    "destination": 2,
+    "image": "media/Destination/Gallery/dalma2_bqt9tl"
+  }
+},
+{
+  "model": "core.destinationimage",
+  "pk": 9,
+  "fields": {
+    "destination": 2,
+    "image": "media/Destination/Gallery/dalma3_mrrlqp"
+  }
+},
+{
+  "model": "core.destinationimage",
+  "pk": 10,
+  "fields": {
+    "destination": 1,
+    "image": "media/Destination/Gallery/Dassam_fall1_byo0he"
+  }
+},
+{
+  "model": "core.destinationimage",
+  "pk": 11,
+  "fields": {
+    "destination": 1,
+    "image": "media/Destination/Gallery/Dassam_fall2_u0vlpp"
+  }
+},
+{
+  "model": "core.destinationimage",
+  "pk": 12,
+  "fields": {
+    "destination": 1,
+    "image": "media/Destination/Gallery/Dassam_fall3_ofea9b"
+  }
+},
+{
+  "model": "core.destinationimage",
+  "pk": 13,
+  "fields": {
+    "destination": 7,
+    "image": "media/Destination/Gallery/Deoghar1_jy6vzn"
+  }
+},
+{
+  "model": "core.destinationimage",
+  "pk": 14,
+  "fields": {
+    "destination": 7,
+    "image": "media/Destination/Gallery/Deoghar2_fibcwo"
+  }
+},
+{
+  "model": "core.destinationimage",
+  "pk": 15,
+  "fields": {
+    "destination": 3,
+    "image": "media/Destination/Gallery/Hundru_Fall1_kduxas"
+  }
+},
+{
+  "model": "core.destinationimage",
+  "pk": 16,
+  "fields": {
+    "destination": 3,
+    "image": "media/Destination/Gallery/Hundru_Fall2_jtzxth"
+  }
+},
+{
+  "model": "core.destinationimage",
+  "pk": 17,
+  "fields": {
+    "destination": 3,
+    "image": "media/Destination/Gallery/Hundru_Fall4_kfq8ay"
+  }
+},
+{
+  "model": "core.destinationimage",
+  "pk": 18,
+  "fields": {
+    "destination": 9,
+    "image": "media/Destination/Gallery/jagannath1_mcmhle"
+  }
+},
+{
+  "model": "core.destinationimage",
+  "pk": 19,
+  "fields": {
+    "destination": 10,
+    "image": "media/Destination/Gallery/mithon1_cxilds"
+  }
+},
+{
+  "model": "core.destinationimage",
+  "pk": 20,
+  "fields": {
+    "destination": 10,
+    "image": "media/Destination/Gallery/mithon2_xx49ag"
+  }
+},
+{
+  "model": "core.destinationimage",
+  "pk": 21,
+  "fields": {
+    "destination": 11,
+    "image": "media/Destination/Gallery/neterhat1_olgnkn"
+  }
+},
+{
+  "model": "core.destinationimage",
+  "pk": 22,
+  "fields": {
+    "destination": 11,
+    "image": "media/Destination/Gallery/neterhat3_qj2ncq"
+  }
+},
+{
+  "model": "core.destinationimage",
+  "pk": 23,
+  "fields": {
+    "destination": 11,
+    "image": "media/Destination/Gallery/neterhat2_vvzk3s"
+  }
+},
+{
+  "model": "core.destinationimage",
+  "pk": 24,
+  "fields": {
+    "destination": 5,
+    "image": "media/Destination/Gallery/Parshnath1_rf0nbi"
+  }
+},
+{
+  "model": "core.destinationimage",
+  "pk": 25,
+  "fields": {
+    "destination": 5,
+    "image": "media/Destination/Gallery/Parshnath2_whew9g"
+  }
+},
+{
+  "model": "core.destinationimage",
+  "pk": 26,
+  "fields": {
+    "destination": 6,
+    "image": "media/Destination/Gallery/Rajrappa1_aank1x"
+  }
+},
+{
+  "model": "core.destinationimage",
+  "pk": 27,
+  "fields": {
+    "destination": 6,
+    "image": "media/Destination/Gallery/Rajrappa2_ewnurk"
+  }
+},
+{
+  "model": "core.destinationimage",
+  "pk": 28,
+  "fields": {
+    "destination": 6,
+    "image": "media/Destination/Gallery/Rajrappa3_qpg2pc"
+  }
+},
+{
+  "model": "core.destinationimage",
+  "pk": 29,
+  "fields": {
+    "destination": 4,
+    "image": "media/Destination/Gallery/chandil_ppazup"
+  }
+}
+]
