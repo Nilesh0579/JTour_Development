@@ -195,19 +195,19 @@ Through this project, I gained practical experience in:
 ## Screenshots
 
 ### Homepage
-![JTour Homepage](screenshot/home.png)
+![JTour Homepage](./Screenshot/home.png)
 
 ### Explore Destinations
-![Explore Page](screenshot/explore.png)
+![Explore Page](./Screenshot/explore.png)
 
 ### About
-![Destination Details](screenshot/about.png)
+![Destination Details](./Screenshot/about.png)
 
 ### Login Page
-![Login Page](screenshot/login.png)
+![Login Page](./Screenshot/login.png)
 
 ### User Dashboard
-![User Dashboard](screenshot/dashboard.png)
+![User Dashboard](./Screenshot/dashboard.png)
 
 ## Author
 
