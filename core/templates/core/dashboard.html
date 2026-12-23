@@ -9,14 +9,14 @@
     <title>My Dashboard | JTour</title>
 </head>
 <body>
-
-    <h1>Welcome, {{ user.username }}!</h1>
-    <hr>
-    <h2>Account Information</h2>
+    <br>
+    <h1><i><u>  Welcome, {{ user.username }} !  </u></i></h1>
+    <hr><br>
+    <h2><u>Account Information</u></h2>
     <p>Username: {{ user.username }}</p>
     <p>Email: {{ user.email }}</p>
-
-    <h2>Booking Summary : </h2>
+    <br><hr><br>
+    <h2><u>Booking Summary</u> :</h2>
     <p>Total Bookings: {{ total_bookings }}</p>
     <p>Pending Bookings: {{ pending_bookings }}</p>
     <p>Confirmed Bookings: {{ confirmed_bookings }}</p>
@@ -24,5 +24,6 @@
     <br>
     <a href="{% url 'my_bookings' %}">View My Bookings</a>
     <a href="{% url 'home' %}">Back to Home</a>
+    <br>
 </body>
 </html>

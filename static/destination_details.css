@@ -14,9 +14,12 @@ body a ,button{
     background-color: rgb(139,252,147);
     padding: 10px;
     border: 1px solid yellowgreen;
+    border-radius: 10px;
 }
-a{
-    margin-left: 50px;
+.back-explore{
+    position: fixed;
+    top: 50%;
+    right: 20px;
 }
 .destination-gallery {
     display: flex;
@@ -27,7 +30,13 @@ a{
     padding: 15px 5px;
     scroll-behavior: smooth;
 }
-
+.description {
+    font-size: 16px;
+}
+.description p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
 .gallery-item {
     flex: 0 0 250px;
 }
@@ -45,12 +54,12 @@ a{
     a{
         margin-left: 0;
     }
+    .back-explore{
+
+    }
 }
 @media (max-width: 600px){
     body form{
         padding: 10px;
-    }
-    a{
-        margin-left: 10px;
     }
 }

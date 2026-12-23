@@ -15,7 +15,7 @@
          alt="{{ destination.name }}"
          width="400">
     <h3>Location: {{ destination.location }}</h3>
-    <p>{{ destination.description }}</p>
+    <div class="description">{{ destination.description|linebreaks }}</div>
     <h3>Category: {{ destination.category }}</h3>
     <h3>Entry Fee: ₹{{ destination.entry_fee }}</h3>
     <hr>
@@ -49,10 +49,9 @@
     <input type="text" id="destination" name="destination" value="{{ destination.name }}" readonly>
     <br><br>
     <button type="submit">Book Now</button>
-
 </form>
     <br>
-    <a href="{% url 'explore' %}">Back to Explore</a>
-
+    <a href="{% url 'explore' %}" class="back-explore">Back to Explore</a>
+    <br><br><br>
 </body>
 </html>

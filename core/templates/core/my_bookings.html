@@ -8,19 +8,21 @@
     <title>Document</title>
 </head>
 <body>
-    <h1>My Bookings</h1>
-    <hr>
+    <br>
+    <h1><u>  <i>My Bookings</i>  </u></h1>
+    <hr><br>
     {% for booking in bookings %}
     <div>
-            <h2>{{ booking.destination.name }}</h2>
+            <h2><u>{{ booking.destination.name }}</u></h2>
             <p>Booking Reference: JT-{{ booking.id }}</p>
             <p>Booking Date: {{booking.booking_date}}</p>
             <p>Number of Visitors: {{booking.visitors}}</p>
             <p>Status: {{booking.status}}</p>       
     </div>
     {% empty %}
-        <p>You have no bookings.</p>
+        <p>Sorry! You have no bookings.</p>
     {% endfor %}
+    <br>
     <a href="{% url 'home' %}">Back to Home</a>
 </body>
 </html>
